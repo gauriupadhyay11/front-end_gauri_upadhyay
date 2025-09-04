@@ -1,0 +1,41 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    padding:0px;
+    font-size: 24px;
+    color:black;
+    text-align: center;
+}
+
+.slide {
+    margin-bottom: 60px;
+}
+
+.title {
+    font-size: 48px;
+    color: #1e50a2;
+}
+
+.green {
+    font-size: 40px;
+    font-weight: bold;
+    vertical-align: sub;
+    color: green; 
+}
+
+
+.highlight-box {
+    background-color:rgb(243, 123, 123);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.link {
+    color: brown;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,22 @@
+body {
+  background: pink;  
+  color: purple;
+  font-family: 'Georgia', serif;
+  padding: 30px;
+}
+
+
+ul li {
+  font-size: 18px;
+  margin: 8px 0;
+  padding: 6px 10px;
+  transition: 0.3s;
+  border-left: 4px solid blueviolet;
+}
+
+
+ul li:hover {
+  background: rgb(221, 144, 221); 
+  transform: scale(1.05);
+  cursor: pointer;
+}

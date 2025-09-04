@@ -1,0 +1,44 @@
+  body {
+  background:#4caf50;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1{
+color:#f5f5dc;
+text-align: center;
+text-decoration: underline;
+}
+ol{
+  color:purple;
+  margin-left: 150px;
+  font-size: 25px;
+  
+}
+.j,.u,.jh,.c{
+  padding-top: 20px;
+}
+.card {
+  background-color: green;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 60%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+ol li{
+  margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background-color: gold;
+transition: transform 0.3s ease, background-color 0.3s;
+  box-shadow: 0 2px 8px yellowgreen;
+  width: fit-content;
+}
+
+ol li:hover {
+  transform: scale(1.05);
+  background-color:yellow;
+  cursor: pointer;
+}
